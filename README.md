@@ -7,7 +7,7 @@
      /   \          ✦ a tiny screensaver for your browser ✦
 ```
 
-![SALUT ASCII Screensaver](screen.png)
+![SALUT ASCII Screensaver](screen.jpg)
 
 **SALUT** turns 3D objects into living ASCII art.
 A butterfly flaps its wings, a donut spins, a sphere turns slowly —
